@@ -1,16 +1,74 @@
-## Hi there 👋
+# 👋 João Domingos Gomes Borges
 
-<!--
-**joaozinho0035/joaozinho0035** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Desenvolvedor focado em **Inteligência Artificial, Automação e Sistemas Inteligentes**
 
-Here are some ideas to get you started:
+📍 Brasília/DF | 18 anos  
+💼 Estagiário em Tecnologia e Inovação (2+ anos de experiência real)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Sobre mim
+
+Sou um desenvolvedor com foco em construção de **sistemas inteligentes com IA**, automações avançadas e integração de tecnologias modernas.
+
+Tenho experiência prática criando:
+
+- 🤖 Agentes de IA 24/7 (LangChain, LangGraph)
+- 🔄 Automações com N8N, APIs e Webhooks
+- 📊 Sistemas com banco de dados (Supabase, Redis, SQL)
+- 🌐 APIs e aplicações com Python (FastAPI, Streamlit)
+- 💬 Bots e sistemas comerciais automatizados
+
+---
+
+## ⚙️ Stack Principal
+
+**Linguagens:**
+- Python
+- JavaScript / TypeScript
+
+**IA & Dados:**
+- LLMs, LangChain, LangGraph
+- Pandas, Machine Learning
+
+**Backend & Infra:**
+- FastAPI
+- Supabase, Redis, PostgreSQL
+- Docker
+
+**Automação:**
+- N8N
+- Webhooks
+- Integrações com APIs (WhatsApp, pagamentos)
+
+---
+
+## 🚀 Projetos em destaque
+
+🔹 **CRUD App**
+Sistema completo de gerenciamento de dados
+
+🔹 **Streamlit FIFA**
+Dashboard interativo com Python
+
+🔹 **Cora Store SaaS**
+Plataforma de catálogo para e-commerce
+
+🔹 **AI Agents System**
+Sistema de agentes inteligentes com memória e decisões
+
+---
+
+## 📈 Objetivo
+
+Busco evoluir como engenheiro de software focado em:
+- IA aplicada
+- Sistemas autônomos
+- Automação de processos complexos
+
+---
+
+## 📫 Contato
+
+📧 joaodomingosgomesborges@gmail.com  
+📱 (61) 99571-1247
